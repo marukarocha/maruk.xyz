@@ -205,10 +205,10 @@ export const Navigation = () => {
                     onClick={(e) => { e.preventDefault(); scrollToSection(item.href); }}
                     className="group flex w-full items-baseline justify-center gap-4 border-b border-white/[0.07] py-4 text-center md:gap-7 md:py-5"
                   >
-                    <span className="text-[0.62rem] font-medium tracking-[0.2em] text-[#00ffcc]/55">
+                    <span className="text-[0.62rem] font-medium tracking-[0.2em] text-[#B7E82E]/55">
                       {String(index + 1).padStart(2, '0')}
                     </span>
-                    <span className="text-4xl font-light text-white transition-[color,transform] duration-300 group-hover:translate-x-2 group-hover:text-[#00ffcc] sm:text-5xl md:text-7xl">
+                    <span className="text-4xl font-light text-white transition-[color,transform] duration-300 group-hover:translate-x-2 group-hover:text-[#B7E82E] sm:text-5xl md:text-7xl">
                       {item.label}
                     </span>
                   </motion.a>
@@ -229,10 +229,10 @@ export const Navigation = () => {
                     onClick={() => setIsOpen(false)}
                     className="group flex w-full items-baseline justify-center gap-4 py-4 text-center md:gap-7 md:py-5"
                   >
-                    <span className="text-[0.62rem] font-medium tracking-[0.2em] text-[#00ffcc]/55">
+                    <span className="text-[0.62rem] font-medium tracking-[0.2em] text-[#B7E82E]/55">
                       {String((isHome ? navItems.length : 0) + 1).padStart(2, '0')}
                     </span>
-                    <span className="text-4xl font-light text-white transition-[color,transform] duration-300 group-hover:translate-x-2 group-hover:text-[#00ffcc] sm:text-5xl md:text-7xl">
+                    <span className="text-4xl font-light text-white transition-[color,transform] duration-300 group-hover:translate-x-2 group-hover:text-[#B7E82E] sm:text-5xl md:text-7xl">
                       Lab
                     </span>
                   </Link>
@@ -246,7 +246,7 @@ export const Navigation = () => {
                 exit={{ opacity: 0 }}
                 transition={{ duration: 0.45, delay: 0.42 }}
                 onClick={(e) => { e.preventDefault(); scrollToSection('#contact'); }}
-                className="mt-8 inline-flex items-center gap-3 border-b border-[#00ffcc]/45 pb-2 text-sm font-medium text-white transition-colors hover:text-[#00ffcc] md:mt-10 md:text-base"
+                className="mt-8 inline-flex items-center gap-3 border-b border-[#B7E82E]/45 pb-2 text-sm font-medium text-white transition-colors hover:text-[#B7E82E] md:mt-10 md:text-base"
               >
                 {language === 'pt' ? 'Começar um projeto' : 'Start a project'}
                 <ArrowRight size={17} strokeWidth={1.7} />

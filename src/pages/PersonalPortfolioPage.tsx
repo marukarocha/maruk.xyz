@@ -179,7 +179,7 @@ const SectionHead = ({
 }) => (
   <div className="mb-10 flex flex-col gap-5 border-t border-white/10 pt-6 md:flex-row md:items-end md:justify-between">
     <div className="max-w-2xl">
-      <p className="font-mono text-[0.6rem] uppercase tracking-[0.28em] text-[#00ffcc]/80">
+      <p className="font-mono text-[0.6rem] uppercase tracking-[0.28em] text-[#B7E82E]/80">
         {index} — {label}
       </p>
       <h2 className="mt-3 text-[2rem] font-semibold leading-[1.05] tracking-tight text-[#ededed] sm:text-4xl lg:text-5xl">
@@ -242,7 +242,7 @@ export const PersonalPortfolioPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-[#0a0a0a] text-[#ededed] selection:bg-[#00ffcc] selection:text-black">
+    <div className="min-h-screen bg-[#0a0a0a] text-[#ededed] selection:bg-[#B7E82E] selection:text-black">
       <div className="pointer-events-none fixed inset-0 z-0 opacity-[0.05] [background-image:radial-gradient(rgba(255,255,255,0.7)_1px,transparent_1px)] [background-size:3px_3px]" />
 
       <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#0a0a0a]/80 backdrop-blur">
@@ -256,7 +256,7 @@ export const PersonalPortfolioPage = () => {
           <Link
             to="/cv"
             viewTransition
-            className="inline-flex items-center gap-2 border-b border-[#00ffcc]/40 pb-0.5 font-mono text-[0.62rem] uppercase tracking-[0.18em] text-[#00ffcc] transition-colors hover:border-[#00ffcc] hover:text-white"
+            className="inline-flex items-center gap-2 border-b border-[#B7E82E]/40 pb-0.5 font-mono text-[0.62rem] uppercase tracking-[0.18em] text-[#B7E82E] transition-colors hover:border-[#B7E82E] hover:text-white"
           >
             <FileText size={12} />
             Currículo
@@ -269,14 +269,14 @@ export const PersonalPortfolioPage = () => {
         <section id="top" className="mx-auto max-w-[1200px] px-4 pb-14 pt-28 sm:px-6 sm:pt-32">
           <div ref={heroRef} className="grid gap-12 lg:grid-cols-12">
             <div className="lg:col-span-7">
-              <p data-hero className="font-mono text-[0.62rem] uppercase tracking-[0.3em] text-[#00ffcc]/80">
+              <p data-hero className="font-mono text-[0.62rem] uppercase tracking-[0.3em] text-[#B7E82E]/80">
                 Portfólio · 2009 — 2026
               </p>
               <h1
                 data-hero
                 className="mt-6 text-[2.7rem] font-semibold leading-[0.97] tracking-tight text-[#ededed] sm:text-6xl lg:text-[4.6rem]"
               >
-                Desenvolvedor <span className="text-[#00ffcc]">Full Stack</span>.
+                Desenvolvedor <span className="text-[#B7E82E]">Full Stack</span>.
               </h1>
               <p data-hero className="mt-8 max-w-xl text-base leading-8 text-white/60 md:text-lg">
                 Mais de 20 anos construindo web, produto e imagem: front-end, WordPress/WooCommerce,
@@ -285,7 +285,7 @@ export const PersonalPortfolioPage = () => {
               <div data-hero className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
                 <a
                   href="#projetos"
-                  className="group inline-flex items-center gap-3 border-b border-white/30 pb-2 font-mono text-[0.64rem] uppercase tracking-[0.2em] text-white transition-colors hover:border-[#00ffcc] hover:text-[#00ffcc]"
+                  className="group inline-flex items-center gap-3 border-b border-white/30 pb-2 font-mono text-[0.64rem] uppercase tracking-[0.2em] text-white transition-colors hover:border-[#B7E82E] hover:text-[#B7E82E]"
                 >
                   Ver projetos
                   <ArrowDown size={13} className="transition-transform group-hover:translate-y-0.5" />
@@ -293,14 +293,14 @@ export const PersonalPortfolioPage = () => {
                 <Link
                   to="/cv"
                   viewTransition
-                  className="group inline-flex items-center gap-2 border-b border-white/15 pb-2 font-mono text-[0.64rem] uppercase tracking-[0.2em] text-white/60 transition-colors hover:border-[#00ffcc] hover:text-[#00ffcc]"
+                  className="group inline-flex items-center gap-2 border-b border-white/15 pb-2 font-mono text-[0.64rem] uppercase tracking-[0.2em] text-white/60 transition-colors hover:border-[#B7E82E] hover:text-[#B7E82E]"
                 >
                   Currículo
                   <FileText size={12} />
                 </Link>
                 <a
                   href={contactHref}
-                  className="group inline-flex items-center gap-2 border-b border-white/15 pb-2 font-mono text-[0.64rem] uppercase tracking-[0.2em] text-white/60 transition-colors hover:border-[#00ffcc] hover:text-[#00ffcc]"
+                  className="group inline-flex items-center gap-2 border-b border-white/15 pb-2 font-mono text-[0.64rem] uppercase tracking-[0.2em] text-white/60 transition-colors hover:border-[#B7E82E] hover:text-[#B7E82E]"
                 >
                   Contato
                   <Mail size={12} />
@@ -334,11 +334,11 @@ export const PersonalPortfolioPage = () => {
                         href={section.href}
                         className="group flex items-baseline gap-4 border-b border-white/[0.06] px-4 py-3 transition-colors last:border-b-0 hover:bg-white/[0.03]"
                       >
-                        <span className="font-mono text-[0.58rem] text-[#00ffcc]/70">{section.index}</span>
+                        <span className="font-mono text-[0.58rem] text-[#B7E82E]/70">{section.index}</span>
                         <span className="flex-1 text-sm text-white/65 transition-colors group-hover:text-white">
                           {section.label}
                         </span>
-                        <ArrowUpRight size={12} className="text-white/15 transition-colors group-hover:text-[#00ffcc]" />
+                        <ArrowUpRight size={12} className="text-white/15 transition-colors group-hover:text-[#B7E82E]" />
                       </a>
                     </li>
                   ))}
@@ -347,7 +347,7 @@ export const PersonalPortfolioPage = () => {
                   <p className="text-xs leading-6 text-white/40">Aberto a vagas CLT/PJ e a projetos sob demanda.</p>
                   <a
                     href={contactHref}
-                    className="mt-2 inline-block font-mono text-[0.58rem] uppercase tracking-[0.16em] text-[#00ffcc] transition-colors hover:text-white"
+                    className="mt-2 inline-block font-mono text-[0.58rem] uppercase tracking-[0.16em] text-[#B7E82E] transition-colors hover:text-white"
                   >
                     maruk.xyz@gmail.com
                   </a>
@@ -363,7 +363,7 @@ export const PersonalPortfolioPage = () => {
             {[...marqueeItems, ...marqueeItems].map((item, index) => (
               <span key={`${item}-${index}`} className="flex items-center gap-8">
                 {item}
-                <span className="text-[#00ffcc]/40">◦</span>
+                <span className="text-[#B7E82E]/40">◦</span>
               </span>
             ))}
           </div>
@@ -396,7 +396,7 @@ export const PersonalPortfolioPage = () => {
                 className="group grid gap-3 border-b border-white/10 py-6 md:grid-cols-[48px_1fr_1.3fr] md:gap-8"
               >
                 <span className="font-mono text-[0.6rem] text-white/25">0{index + 1}</span>
-                <h3 className="text-xl font-medium tracking-tight text-white transition-colors group-hover:text-[#00ffcc] md:text-2xl">
+                <h3 className="text-xl font-medium tracking-tight text-white transition-colors group-hover:text-[#B7E82E] md:text-2xl">
                   {item.title}
                 </h3>
                 <div>
@@ -416,7 +416,7 @@ export const PersonalPortfolioPage = () => {
             <Link
               to="/cv"
               viewTransition
-              className="inline-flex items-center gap-2 border-b border-[#00ffcc]/40 pb-1 font-mono text-[0.6rem] uppercase tracking-[0.16em] text-[#00ffcc] transition-colors hover:border-[#00ffcc] hover:text-white"
+              className="inline-flex items-center gap-2 border-b border-[#B7E82E]/40 pb-1 font-mono text-[0.6rem] uppercase tracking-[0.16em] text-[#B7E82E] transition-colors hover:border-[#B7E82E] hover:text-white"
             >
               Currículo completo
               <ArrowUpRight size={12} />
@@ -429,7 +429,7 @@ export const PersonalPortfolioPage = () => {
                 data-reveal
                 className="grid gap-2 border-b border-white/10 py-6 md:grid-cols-[150px_1fr_1.4fr] md:gap-8"
               >
-                <span className="font-mono text-[0.6rem] uppercase tracking-[0.14em] text-[#00ffcc]/70">
+                <span className="font-mono text-[0.6rem] uppercase tracking-[0.14em] text-[#B7E82E]/70">
                   {item.period}
                 </span>
                 <div>
@@ -468,13 +468,13 @@ export const PersonalPortfolioPage = () => {
               >
                 <div className="grid grid-cols-[36px_1fr_auto] items-center gap-4 py-6 md:grid-cols-[48px_1.15fr_0.85fr_auto] md:py-7">
                   <span className="font-mono text-[0.6rem] text-white/25">0{index + 1}</span>
-                  <h3 className="text-2xl font-medium tracking-tight text-white transition-all duration-300 group-hover:translate-x-1 group-hover:text-[#00ffcc] md:text-3xl">
+                  <h3 className="text-2xl font-medium tracking-tight text-white transition-all duration-300 group-hover:translate-x-1 group-hover:text-[#B7E82E] md:text-3xl">
                     {project.name}
                   </h3>
                   <p className="hidden font-mono text-[0.58rem] uppercase tracking-[0.16em] text-white/30 md:block">
                     {project.category}
                   </p>
-                  <span className="flex items-center gap-3 font-mono text-[0.55rem] uppercase tracking-[0.16em] text-white/25 transition-colors group-hover:text-[#00ffcc]">
+                  <span className="flex items-center gap-3 font-mono text-[0.55rem] uppercase tracking-[0.16em] text-white/25 transition-colors group-hover:text-[#B7E82E]">
                     <span className="hidden sm:inline">Abrir case</span>
                     <ArrowUpRight size={15} />
                   </span>
@@ -512,7 +512,7 @@ export const PersonalPortfolioPage = () => {
                   <span className="font-mono text-[0.52rem] uppercase tracking-[0.14em] text-white/50">
                     {hovered?.category ?? ''}
                   </span>
-                  <span className="font-mono text-[0.52rem] uppercase tracking-[0.14em] text-[#00ffcc]">abrir ↗</span>
+                  <span className="font-mono text-[0.52rem] uppercase tracking-[0.14em] text-[#B7E82E]">abrir ↗</span>
                 </div>
               </div>
             </div>
@@ -522,13 +522,13 @@ export const PersonalPortfolioPage = () => {
           <div className="mt-20">
             <div className="mb-8 flex flex-col justify-between gap-4 border-t border-white/10 pt-6 md:flex-row md:items-end">
               <div>
-                <p className="font-mono text-[0.58rem] uppercase tracking-[0.24em] text-[#00ffcc]/70">Laboratório</p>
+                <p className="font-mono text-[0.58rem] uppercase tracking-[0.24em] text-[#B7E82E]/70">Laboratório</p>
                 <h3 className="mt-2 text-2xl font-semibold tracking-tight text-white md:text-3xl">Experimentos interativos.</h3>
               </div>
               <Link
                 to="/playground"
                 viewTransition
-                className="inline-flex items-center gap-2 border-b border-white/15 pb-1 font-mono text-[0.6rem] uppercase tracking-[0.16em] text-white/50 transition-colors hover:border-[#00ffcc] hover:text-[#00ffcc]"
+                className="inline-flex items-center gap-2 border-b border-white/15 pb-1 font-mono text-[0.6rem] uppercase tracking-[0.16em] text-white/50 transition-colors hover:border-[#B7E82E] hover:text-[#B7E82E]"
               >
                 Ver playground
                 <ArrowUpRight size={12} />
@@ -540,7 +540,7 @@ export const PersonalPortfolioPage = () => {
                   key={experiment.id}
                   to={`/playground/${experiment.id}`}
                   viewTransition
-                  className="group overflow-hidden border border-white/10 bg-white/[0.02] transition-colors hover:border-[#00ffcc]/45"
+                  className="group overflow-hidden border border-white/10 bg-white/[0.02] transition-colors hover:border-[#B7E82E]/45"
                 >
                   <div className="aspect-[4/3] overflow-hidden bg-black">
                     <img
@@ -552,8 +552,8 @@ export const PersonalPortfolioPage = () => {
                   </div>
                   <div className="p-4">
                     <div className="flex items-baseline justify-between gap-3">
-                      <h4 className="text-base font-semibold text-white transition-colors group-hover:text-[#00ffcc]">{experiment.title}</h4>
-                      <ArrowUpRight size={14} className="shrink-0 text-white/25 transition-colors group-hover:text-[#00ffcc]" />
+                      <h4 className="text-base font-semibold text-white transition-colors group-hover:text-[#B7E82E]">{experiment.title}</h4>
+                      <ArrowUpRight size={14} className="shrink-0 text-white/25 transition-colors group-hover:text-[#B7E82E]" />
                     </div>
                     <p className="mt-2 text-xs leading-5 text-white/50">{experiment.description}</p>
                     <div className="mt-3 flex flex-wrap gap-2">
@@ -639,7 +639,7 @@ export const PersonalPortfolioPage = () => {
                   href="https://vimeo.com/816333951"
                   target="_blank"
                   rel="noreferrer"
-                  className="font-mono text-[0.55rem] uppercase tracking-[0.16em] text-[#00ffcc] transition-colors hover:text-white"
+                  className="font-mono text-[0.55rem] uppercase tracking-[0.16em] text-[#B7E82E] transition-colors hover:text-white"
                 >
                   Vimeo ↗
                 </a>
@@ -660,7 +660,7 @@ export const PersonalPortfolioPage = () => {
                         <span className="font-mono text-[0.55rem] text-white/20">0{index + 1}</span>
                         {video.title}
                       </span>
-                      <ArrowUpRight size={13} className="text-white/20 transition-colors group-hover:text-[#00ffcc]" />
+                      <ArrowUpRight size={13} className="text-white/20 transition-colors group-hover:text-[#B7E82E]" />
                     </a>
                   </li>
                 ))}
@@ -734,9 +734,9 @@ export const PersonalPortfolioPage = () => {
 
         {/* 08 CONTATO */}
         <section id="contato" className="mx-auto max-w-[1200px] px-4 py-20 sm:px-6 sm:py-24">
-          <p className="font-mono text-[0.6rem] uppercase tracking-[0.28em] text-[#00ffcc]/80">08 — Contato</p>
+          <p className="font-mono text-[0.6rem] uppercase tracking-[0.28em] text-[#B7E82E]/80">08 — Contato</p>
           <h2 className="mt-4 max-w-3xl text-[2.6rem] font-semibold leading-[0.98] tracking-tight text-white sm:text-6xl">
-            Vamos <span className="text-[#00ffcc]">conversar</span>.
+            Vamos <span className="text-[#B7E82E]">conversar</span>.
           </h2>
           <p className="mt-6 max-w-xl text-base leading-8 text-white/55">
             Aberto a vagas e a projetos sob demanda. Me conte o contexto — time, produto ou problema —
@@ -745,7 +745,7 @@ export const PersonalPortfolioPage = () => {
           <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
             <a
               href={contactHref}
-              className="group inline-flex items-center gap-3 border-b border-[#00ffcc]/50 pb-2 font-mono text-[0.66rem] uppercase tracking-[0.2em] text-[#00ffcc] transition-colors hover:border-[#00ffcc] hover:text-white"
+              className="group inline-flex items-center gap-3 border-b border-[#B7E82E]/50 pb-2 font-mono text-[0.66rem] uppercase tracking-[0.2em] text-[#B7E82E] transition-colors hover:border-[#B7E82E] hover:text-white"
             >
               <Mail size={14} />
               maruk.xyz@gmail.com
@@ -753,20 +753,20 @@ export const PersonalPortfolioPage = () => {
             <Link
               to="/cv"
               viewTransition
-              className="group inline-flex items-center gap-2 border-b border-white/20 pb-2 font-mono text-[0.66rem] uppercase tracking-[0.2em] text-white/60 transition-colors hover:border-[#00ffcc] hover:text-[#00ffcc]"
+              className="group inline-flex items-center gap-2 border-b border-white/20 pb-2 font-mono text-[0.66rem] uppercase tracking-[0.2em] text-white/60 transition-colors hover:border-[#B7E82E] hover:text-[#B7E82E]"
             >
               <FileText size={13} />
               Currículo
             </Link>
           </div>
           <div className="mt-10 flex items-center gap-5 text-white/35">
-            <a href="https://github.com/marukarocha/" target="_blank" rel="noreferrer" aria-label="GitHub" className="transition-colors hover:text-[#00ffcc]">
+            <a href="https://github.com/marukarocha/" target="_blank" rel="noreferrer" aria-label="GitHub" className="transition-colors hover:text-[#B7E82E]">
               <Github size={18} />
             </a>
-            <a href="https://www.instagram.com/maruk.xyz/" target="_blank" rel="noreferrer" aria-label="Instagram" className="transition-colors hover:text-[#00ffcc]">
+            <a href="https://www.instagram.com/maruk.xyz/" target="_blank" rel="noreferrer" aria-label="Instagram" className="transition-colors hover:text-[#B7E82E]">
               <Instagram size={18} />
             </a>
-            <a href="mailto:maruk.xyz@gmail.com" aria-label="Email" className="transition-colors hover:text-[#00ffcc]">
+            <a href="mailto:maruk.xyz@gmail.com" aria-label="Email" className="transition-colors hover:text-[#B7E82E]">
               <Mail size={18} />
             </a>
           </div>
@@ -776,9 +776,9 @@ export const PersonalPortfolioPage = () => {
           <div className="mx-auto flex max-w-[1200px] flex-col items-center justify-between gap-3 font-mono text-[0.55rem] uppercase tracking-[0.18em] text-white/25 sm:flex-row">
             <p>© 2026 Maruk.xyz</p>
             <div className="flex items-center gap-6">
-              <Link to="/cv" viewTransition className="transition-colors hover:text-[#00ffcc]">Currículo</Link>
-              <Link to="/playground" viewTransition className="transition-colors hover:text-[#00ffcc]">Playground</Link>
-              <a href={contactHref} className="transition-colors hover:text-[#00ffcc]">Contato</a>
+              <Link to="/cv" viewTransition className="transition-colors hover:text-[#B7E82E]">Currículo</Link>
+              <Link to="/playground" viewTransition className="transition-colors hover:text-[#B7E82E]">Playground</Link>
+              <a href={contactHref} className="transition-colors hover:text-[#B7E82E]">Contato</a>
             </div>
           </div>
         </footer>

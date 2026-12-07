@@ -10,7 +10,7 @@ export default {
       fontFamily: {
         sans: ['Inter', 'sans-serif'],
         mono: ['JetBrains Mono', 'monospace'],
-        display: ['Inter', 'sans-serif'],
+        display: ['Inter Tight', 'Inter', 'sans-serif'],
       },
       colors: {
         primary: {

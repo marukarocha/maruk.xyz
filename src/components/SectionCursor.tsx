@@ -39,7 +39,7 @@ const presets: Record<CursorPreset, {
   glowIntensity: number;
 }> = {
   hologram: {
-    color: '#00ffcc',
+    color: '#B7E82E',
     hoverColor: '#ffaa00',
     size: 32,
     hoverSize: 48,
@@ -69,7 +69,7 @@ const presets: Record<CursorPreset, {
     glowIntensity: 0,
   },
   glow: {
-    color: '#00ffcc',
+    color: '#B7E82E',
     hoverColor: '#ffffff',
     size: 28,
     hoverSize: 44,
